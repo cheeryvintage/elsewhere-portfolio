@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#fff"/>
+  <rect x="0.5" y="0.5" width="63" height="63" fill="none" stroke="#111"/>
+  <text x="32" y="45" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="34" font-weight="300" fill="#111">在</text>
+</svg>
