@@ -481,6 +481,58 @@ ol {
   max-height: 84svh;
 }
 
+/* ---------------- Contact ---------------- */
+
+.contact {
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.contact__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 24px;
+  padding-top: clamp(54px, 7.4vh, 100px);
+  padding-bottom: clamp(64px, 8vh, 112px);
+}
+
+.contact__eyebrow {
+  align-self: start;
+}
+
+.contact__body {
+  text-align: right;
+}
+
+.contact__name {
+  font-family: var(--font-latin);
+  font-size: clamp(26px, 2.8vw, 44px);
+  font-weight: 300;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+}
+
+.contact__email {
+  display: inline-block;
+  margin-top: 14px;
+  font-family: var(--font-latin);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+.contact__email:hover {
+  color: var(--ink);
+  text-decoration-color: var(--ink);
+}
+
 /* ---------------- Footer ---------------- */
 
 .site-foot {
@@ -981,6 +1033,27 @@ dialog::backdrop {
   .group--single.group--solo {
     min-height: auto;
     padding-block: 0;
+  }
+
+  .contact__inner {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 14px;
+    padding-top: 44px;
+    padding-bottom: 58px;
+  }
+
+  .contact__body {
+    text-align: left;
+  }
+
+  .contact__name {
+    font-size: clamp(28px, 9vw, 38px);
+  }
+
+  .contact__email {
+    margin-top: 11px;
+    font-size: 11px;
   }
 
   .site-foot__inner {

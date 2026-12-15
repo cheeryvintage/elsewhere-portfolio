@@ -125,4 +125,11 @@ README.md                  本说明
 
 ---
 
+## 联系方式
+
+Shao Xinya  
+[shaoxinya0117@163.com](mailto:shaoxinya0117@163.com)
+
+---
+
 © 2026　影像版权归原作者所有。
